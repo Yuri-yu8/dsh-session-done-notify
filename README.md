@@ -7,7 +7,7 @@ Post a clickable macOS banner when a DSH session finishes a turn, waits for appr
 ## Install
 
 ```sh
-dsh plugin --profile desktop add github:yuzhongyu/dsh-session-done-notify
+dsh plugin --profile desktop add github:Yuri-yu8/dsh-session-done-notify
 ```
 
 Restart DSH once after installing — the plugin is linked into the profile and the host half only loads at startup.

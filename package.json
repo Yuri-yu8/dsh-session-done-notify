@@ -33,11 +33,11 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/yuzhongyu/dsh-session-done-notify.git"
+    "url": "git+https://github.com/Yuri-yu8/dsh-session-done-notify.git"
   },
-  "homepage": "https://github.com/yuzhongyu/dsh-session-done-notify#readme",
+  "homepage": "https://github.com/Yuri-yu8/dsh-session-done-notify#readme",
   "bugs": {
-    "url": "https://github.com/yuzhongyu/dsh-session-done-notify/issues"
+    "url": "https://github.com/Yuri-yu8/dsh-session-done-notify/issues"
   },
   "dsh": {
     "bundle": {
