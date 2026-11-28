@@ -1,0 +1,10 @@
+node_modules/
+.DS_Store
+
+# Built on first use by helper/build.sh — never commit the compiled app.
+helper/DSH Notify.app/
+helper/*.o
+helper/*.swiftmodule
+helper/*.dSYM/
+
+*.tgz

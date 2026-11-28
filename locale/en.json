@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Turn finished notifications",
+    "description": "Posts a system banner with a chime when a turn finishes, when a tool waits for your approval, or when the agent asks you a question; a finished turn's banner carries that turn's text reply, cut when long. Clicking the banner brings DeepSeek Harness forward and opens that session at the announced turn. Switches for on/off, reply text, and sound live on the plugin's own page and apply immediately. Chime and display also follow your macOS notification settings. The first use compiles the notifier on this machine and needs Xcode Command Line Tools."
+  }
+}

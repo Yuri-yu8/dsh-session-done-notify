@@ -1,0 +1,55 @@
+{
+  "name": "dsh-session-done-notify",
+  "version": "1.6.1",
+  "description": "Post a clickable macOS banner when a DSH session finishes a turn, waits for approval, or asks a question — with the reply text, and a jump to that turn on click",
+  "license": "MIT",
+  "author": "yuzhongyu",
+  "type": "module",
+  "exports": {
+    ".": "./index.cjs",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./assets/*": "./assets/*"
+  },
+  "files": [
+    "index.cjs",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "assets",
+    "helper/main.swift",
+    "helper/post.swift",
+    "helper/build.sh",
+    "helper/assets/AppIcon.png"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "notification",
+    "macos"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yuzhongyu/dsh-session-done-notify.git"
+  },
+  "homepage": "https://github.com/yuzhongyu/dsh-session-done-notify#readme",
+  "bugs": {
+    "url": "https://github.com/yuzhongyu/dsh-session-done-notify/issues"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-plugin-manager"
+      ]
+    }
+  }
+}
